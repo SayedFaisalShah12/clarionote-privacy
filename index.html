@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClarioNote Privacy Policy</title>
+<meta name="description" content="Privacy policy for ClarioNote — an offline-first document scanner, reader and summarizer.">
+<style>
+  :root {
+    --ink: #1f2430;
+    --muted: #5b6474;
+    --accent: #635BFF;
+    --bg: #f7f7fb;
+    --card: #ffffff;
+    --line: #e7e8ef;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 72px; }
+  header {
+    background: linear-gradient(135deg, #7E73FF 0%, #635BFF 100%);
+    color: #fff;
+    padding: 40px 20px 36px;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 6px; font-size: 1.9rem; letter-spacing: -0.3px; }
+  header p { margin: 0; opacity: 0.92; font-size: 0.98rem; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 8px 28px 28px;
+    margin-top: 28px;
+    box-shadow: 0 1px 3px rgba(20,24,40,0.04);
+  }
+  h2 {
+    font-size: 1.18rem;
+    margin: 30px 0 10px;
+    padding-top: 6px;
+    letter-spacing: -0.2px;
+  }
+  p { margin: 12px 0; color: var(--ink); }
+  strong { font-weight: 650; }
+  a { color: var(--accent); word-break: break-word; }
+  ul { margin: 12px 0; padding-left: 22px; }
+  li { margin: 6px 0; }
+  .updated { color: var(--muted); font-size: 0.92rem; margin-top: 2px; }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.86rem;
+    margin-top: 40px;
+  }
+  @media (max-width: 520px) {
+    body { font-size: 16px; }
+    .card { padding: 4px 18px 22px; }
+    header h1 { font-size: 1.55rem; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>ClarioNote Privacy Policy</h1>
+  <p>Scan. Understand. Summarize.</p>
+</header>
+
+<div class="wrap">
+  <div class="card">
+    <p class="updated"><em>Last updated: 22 December 2026</em></p>
+
+    <p>ClarioNote keeps your documents on your device. We do not run servers that receive your
+    documents, we do not require an account, and the app contains no advertising SDKs and no
+    analytics of our own. AI summaries and answers use Google Gemini and work out of the box;
+    the text you summarize or ask about is sent to Google only when you request it, and nothing
+    is uploaded automatically.</p>
+
+    <h2>What stays on your device</h2>
+    <p>Scanned images, imported PDFs and images, extracted text, summaries, folders and chat
+    history are stored in the app's private storage, and the library database is encrypted
+    with a key held in the Android Keystore. Other apps cannot read it. It is excluded
+    from Android cloud backup and device transfer, and it is deleted when you uninstall
+    ClarioNote or use <strong>Settings &rarr; Clear all data</strong>.</p>
+
+    <h2>Text recognition</h2>
+    <p>Document scanning and text recognition use Google ML Kit, which processes images on your
+    device.</p>
+    <p>ML Kit is a Google component and may send Google diagnostic and usage information about how
+    these features perform. This is governed by Google's terms for ML Kit:
+    <a href="https://developers.google.com/ml-kit/terms">https://developers.google.com/ml-kit/terms</a>.</p>
+
+    <h2>AI summaries and answers (Google Gemini)</h2>
+    <p>AI works without any setup. By default your requests are routed through ClarioNote's own
+    Google Firebase project to the Google Gemini API, on Google's free tier &mdash; no API key is
+    stored in the app. You can instead add your own Gemini API key from Google AI Studio in
+    <strong>Settings &rarr; Online AI</strong>; it is stored encrypted on your phone (Android Keystore), sent only
+    to Google with each request, and used in place of the shared access so you get your own quota
+    and model choice. You can remove it at any time, and AI keeps working on the built-in access.</p>
+    <p>Text is sent to Google's Gemini API only when you tap Summarize or ask a question:</p>
+    <ul>
+      <li><strong>Summaries:</strong> the text of the pages you chose.</li>
+      <li><strong>Questions:</strong> your question, the passages of the document that best match it (found on your
+      phone), and your last few messages in that conversation.</li>
+    </ul>
+    <p>Nothing is sent automatically or in the background, and file images are never sent. Google
+    processes this text under its own terms (the Gemini API Additional Terms of Service and
+    Google's Privacy Policy). <strong>On Google's free tier, Google may use the text to improve its
+    products, and human reviewers may read it</strong>, so don't send documents with sensitive personal,
+    medical or financial information. Google's paid tier handles data differently; see Google's
+    terms. Google, not ClarioNote, decides where the service is available and what it costs.</p>
+    <p>On phones that have it, Android's built-in Gemini Nano (provided by Android AICore) can write
+    short bullet summaries on the device itself, without sending text anywhere.</p>
+
+    <h2>Network access</h2>
+    <p>ClarioNote uses the internet only to send the AI requests you start &mdash; routed through Google
+    Firebase to the Gemini API, as described above. It checks whether you are connected so it can
+    tell you when you are offline. Google ML Kit may
+    also connect to Google as described above. Scanning, text recognition, reading, search and
+    export all work offline.</p>
+
+    <h2>Permissions</h2>
+    <p>ClarioNote does not request camera, storage or photo permissions. It requests internet
+    and network-state access, used only for Gemini requests you start and to detect when you
+    are offline, and permission to connect to Android's built-in AI service (AICore) on phones that have it. Scanning uses the Google
+    document scanner or your camera app, and files and photos come through the Android system
+    pickers &mdash; the app receives only the items you choose.</p>
+    <p>ClarioNote does not read SMS, notifications, contacts or other apps' messages. Text from
+    other apps arrives only when you share it to ClarioNote.</p>
+
+    <h2>Content you share to ClarioNote</h2>
+    <p>When you choose ClarioNote in another app's share menu (for example a WhatsApp "Export
+    chat" file, an email, a PDF or photos), Android gives ClarioNote that item only. The app
+    copies it into its private storage, shows it to you, and saves it to your library only if
+    you confirm or start the import. Temporary copies are deleted afterwards. Chat exports are
+    tidied on the device (times, media placeholders and system notices are removed); nothing
+    is uploaded.</p>
+
+    <h2>Sharing and export</h2>
+    <p>Content leaves the app only when you export or share it, to a destination you choose:
+    copying it, sharing it through Android's share menu, or saving a PDF or text file where you
+    pick. Exported copies are not protected by ClarioNote's encryption, so keep them somewhere
+    safe. Files prepared for sharing are kept in the app's private cache and removed the next
+    time the app starts or exports something.</p>
+
+    <h2>Logs</h2>
+    <p>Diagnostic logs record events and counts (for example "document created, 3 pages"), never
+    document text, and stay on the device.</p>
+
+    <h2>Children</h2>
+    <p>ClarioNote is a general-purpose productivity tool and does not knowingly collect
+    information from anyone.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy or your data: <a href="mailto:agcasma59@gmail.com">agcasma59@gmail.com</a></p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the updated version will be shown in the app and on the store
+    listing.</p>
+  </div>
+
+  <footer>&copy; 2026 ClarioNote</footer>
+</div>
+</body>
+</html>
